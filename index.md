@@ -10,3 +10,10 @@ title: Saruhan Şentürk — Uygulamalar
 
 - [Gizlilik politikası](cengelika/gizlilik/)
 - İletişim: sarapps.support@gmail.com
+
+## Bağlama Akort
+
+Bağlama, cura ve divan sazı için hassas akort ve Türk usulleriyle metronom.
+
+- [Gizlilik politikası](baglama-akort/gizlilik/)
+- İletişim: sarapps.support@gmail.com
