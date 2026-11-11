@@ -25,3 +25,9 @@ Bağlama, cura ve divan sazı için hassas akort ve Türk usulleriyle metronom.
 - [Gizlilik politikası / Privacy policy](retroburn/gizlilik/)
 - İletişim: sarapps.support@gmail.com
 
+## Kayıp Katana
+
+Japon temalı, internetsiz oynanan samuray platform oyunu.
+
+- [Gizlilik politikası / Privacy policy](kayip-katana/gizlilik/)
+- İletişim: sarapps.support@gmail.com
