@@ -5,7 +5,7 @@ permalink: /kayip-katana/gizlilik/
 
 # Kayıp Katana Gizlilik Politikası
 
-Son güncelleme: 11 Kasım 2026
+Son güncelleme: 3 Aralık 2026
 
 Kayıp Katana, Japon temalı bir samuray platform oyunudur. Oyun ücretsiz indirilir; reklam gösterir ve isteğe bağlı uygulama içi satın almalar sunar. Bu politika, hangi bilgilerin nasıl kullanıldığını ve 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) kapsamındaki haklarınızı açıklar.
 
@@ -46,6 +46,7 @@ Bu bilgiler geliştiriciye gelmez; Google tarafından işlenir. Google'ın veril
 ## Reklam izni ve tercihleriniz
 
 - **AEA, Birleşik Krallık ve İsviçre:** Reklamlar yüklenmeden önce Google'ın kullanıcı mesajlaşma platformu (UMP) ile onayınız istenir. Kişiselleştirilmiş reklamı reddedebilirsiniz; o durumda yalnızca sınırlı veya kişiselleştirilmemiş reklam gösterilir. Seçiminizi istediğiniz zaman oyunda *Ayarlar › Reklam gizlilik seçenekleri* bölümünden değiştirebilirsiniz.
+- **ABD eyaletleri (Kaliforniya ve gizlilik yasası olan diğer eyaletler):** Kişisel bilgilerinizin hedefli reklam için "satılmasını veya paylaşılmasını" reddetme hakkınız vardır. Oyunda *Ayarlar › Reklam gizlilik seçenekleri* bölümündeki "Verilerimi satma veya paylaşma" seçeneğiyle bunu reddedebilirsiniz; bu durumda Google size kişiselleştirilmiş reklam göstermez.
 - **Android:** Kişiselleştirilmiş reklamları kapatmak ya da reklam kimliğinizi sıfırlamak için telefonun Ayarlar → Google → Reklamlar bölümü (Android sürümüne göre Ayarlar → Gizlilik → Reklamlar).
 
 ## Satın almalar
@@ -84,7 +85,7 @@ Bu politika değişirse güncel hâli bu sayfada yayımlanır ve "Son güncellem
 
 # Lost Katana Privacy Policy
 
-Last updated: 11 November 2026
+Last updated: 3 December 2026
 
 Lost Katana (Kayıp Katana) is a Japanese-themed samurai platformer. The game is free to download; it shows ads and offers optional in-app purchases.
 
@@ -121,6 +122,7 @@ This data goes to Google, not to the developer. How Google uses it: https://poli
 ## Ad consent and your choices
 
 - **EEA, UK and Switzerland:** before any ad loads, your consent is requested through Google's User Messaging Platform (UMP). You can refuse personalised ads; you then see limited or non-personalised ads only. You can change your choice at any time in the game under *Settings › Ad privacy choices*.
+- **US states (California and other states with privacy laws):** you have the right to opt out of the "sale or sharing" of your personal information for targeted advertising. Choose "Don't sell or share my data" in the game under *Settings › Ad privacy choices*; Google then stops showing you personalised ads.
 - **Android:** to turn off personalised ads or reset your advertising ID, open Settings → Google → Ads (or Settings → Privacy → Ads, depending on your Android version).
 
 ## Purchases
