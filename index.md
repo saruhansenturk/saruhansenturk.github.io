@@ -31,3 +31,10 @@ Japon temalı, internetsiz oynanan samuray platform oyunu.
 
 - [Gizlilik politikası / Privacy policy](kayip-katana/gizlilik/)
 - İletişim: sarapps.support@gmail.com
+
+## GeoMinder
+
+Bir yere vardığında, ayrıldığında ya da belirlediğin saatte hatırlatan; yolculukta durağına yaklaşınca alarm çalan uygulama.
+
+- [Gizlilik politikası / Privacy policy](geominder/gizlilik/)
+- İletişim: sarapps.support@gmail.com
