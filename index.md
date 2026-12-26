@@ -45,3 +45,10 @@ Kendi kafeni işlettiğin, internetsiz oynanan 3D kafe oyunu.
 
 - [Gizlilik politikası / Privacy policy](kose-kafe/gizlilik/)
 - İletişim: sarapps.support@gmail.com
+
+## Kaşif
+
+Bursa'nın tarihî sokaklarında bilmece çözerek ilerlediğin, konuma dayalı şehir hazine avı.
+
+- [Gizlilik politikası / Privacy policy](kasif/gizlilik/)
+- İletişim: sarapps.support@gmail.com
