@@ -38,3 +38,10 @@ Bir yere vardığında, ayrıldığında ya da belirlediğin saatte hatırlatan;
 
 - [Gizlilik politikası / Privacy policy](geominder/gizlilik/)
 - İletişim: sarapps.support@gmail.com
+
+## Köşe Kafe
+
+Kendi kafeni işlettiğin, internetsiz oynanan 3D kafe oyunu.
+
+- [Gizlilik politikası / Privacy policy](kose-kafe/gizlilik/)
+- İletişim: sarapps.support@gmail.com
